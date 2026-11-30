@@ -37,8 +37,8 @@ I design and build fast, accessible websites, interactive 3D browser experiences
       <h3><a href="https://courseforge-66rl.onrender.com/">CourseForge</a></h3>
       <p>Agentic AI learning platform that turns YouTube videos and playlists into structured courses with a grounded AI tutor, quizzes, and spaced-repetition revision.</p>
       <ul>
-        <li>Transcript ingestion, curriculum synthesis, RAG tutor with timestamp citations</li>
-        <li>Dockerized FastAPI + React app deployed on Render</li>
+        <li>Transcript ingestion (captions with Whisper fallback), curriculum synthesis, RAG tutor with timestamp citations, SM-2 flashcards</li>
+        <li>Switchable LLM backend (Ollama locally or any OpenAI-compatible API), pytest suite, Dockerized and deployed on Render</li>
         <li><code>Python</code> <code>FastAPI</code> <code>SQLAlchemy</code> <code>React</code> <code>Docker</code></li>
       </ul>
       <strong>Live website:</strong> <a href="https://courseforge-66rl.onrender.com/">courseforge-66rl.onrender.com</a> <sub>(free tier, first load may take ~30s)</sub>
@@ -65,6 +65,27 @@ I design and build fast, accessible websites, interactive 3D browser experiences
       </table>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <table>
+        <tr>
+          <td width="50%" valign="top">
+            <h3><a href="https://holistic-facilities-v5-adik5.vercel.app/">Holistic Facilities</a></h3>
+            <p>Website for a facility management and manpower services company in Gurgaon &amp; Delhi NCR: services, trust signals, testimonials, and quote/callback enquiry flow.</p>
+            <ul>
+              <li>Animated intro, editorial typography, dark premium visual system</li>
+              <li>Built for conversion: clear calls to action for quotes and callbacks</li>
+              <li>Deployed on Vercel</li>
+            </ul>
+            <strong>Live website:</strong> <a href="https://holistic-facilities-v5-adik5.vercel.app/">holistic-facilities-v5-adik5.vercel.app</a>
+          </td>
+          <td width="50%" valign="middle">
+            <a href="https://holistic-facilities-v5-adik5.vercel.app/"><img src="./assets/holistic-facilities-preview.png" alt="Holistic Facilities" width="100%" /></a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -76,6 +97,19 @@ I design and build fast, accessible websites, interactive 3D browser experiences
 | **Websites that perform** | Fast, accessible, SEO-ready sites with security headers and a clean deployment setup. |
 | **Interactive 3D and motion** | Three.js and React Three Fiber scenes with GSAP animation for products, spaces, and brands. |
 | **Full-stack AI products** | Python/FastAPI and React applications with RAG pipelines, containerized and deployed. |
+
+---
+
+## Automation Systems
+
+End-to-end Python automation I designed and run myself (private tooling, not public repos):
+
+- **B2B lead data scraper:** Playwright-driven Google Maps collection into a 32-column enriched Excel file (200+ records across the US, UK and India).
+- **Email warmup system:** multi-account sender with LLM-generated (Groq) content, IMAP-based spam rescue and a gradual daily ramp-up.
+- **Email sequencing:** automated multi-step sequences with IMAP reply detection.
+- **Internship scraper:** multi-platform collection feeding a 166-company hiring tracker and a 51-listing Python internship tracker.
+
+**Tools:** Python, Playwright, Groq API, IMAP/SMTP, FastAPI.
 
 ---
 
@@ -92,6 +126,7 @@ I design and build fast, accessible websites, interactive 3D browser experiences
   <img src="https://img.shields.io/badge/FastAPI-0a0908?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Docker-0a0908?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
   <img src="https://img.shields.io/badge/Playwright-0a0908?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Kotlin-practice--level-0a0908?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin (practice-level)" />
 </p>
 
 ---
