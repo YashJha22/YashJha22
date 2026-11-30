@@ -1,16 +1,19 @@
 <div align="center">
 
+<img src="./assets/logo.jpg" alt="Build with Yash logo" width="150" />
+
 # Yash Jha
-### Full-Stack Engineer · Interactive 3D Web · Agentic AI Products
+### Full-Stack Software Developer · App Developer · Agentic AI Engineer
 **Founder, Build with Yash**
 
-I design and build fast, accessible websites, interactive 3D browser experiences, and full-stack AI applications, from first prototype to deployed product.
+I build complete products, taking an idea from scratch to a working, deployed application: web apps, mobile apps, AI-powered software, and automation systems.
 
 <p>
   <a href="mailto:iyashjha@gmail.com"><img src="https://img.shields.io/badge/Email-iyashjha%40gmail.com-0a0908?style=for-the-badge&logo=gmail&logoColor=dfba73" alt="Email Yash Jha" /></a>
   <a href="https://buildora-studio.netlify.app/"><img src="https://img.shields.io/badge/Live-Buildora-8f6b24?style=for-the-badge&logoColor=ffffff" alt="Buildora Live" /></a>
   <a href="https://courseforge-66rl.onrender.com/"><img src="https://img.shields.io/badge/Live-CourseForge-7f1d1d?style=for-the-badge&logoColor=ffffff" alt="CourseForge Live" /></a>
   <a href="https://anantarth.online"><img src="https://img.shields.io/badge/Live-Anant%20Arth-1c1917?style=for-the-badge&logoColor=dfba73" alt="Anant Arth Live" /></a>
+  <a href="https://holistic-facilities-v5-adik5.vercel.app/"><img src="https://img.shields.io/badge/Live-Holistic%20Facilities-14532d?style=for-the-badge&logoColor=ffffff" alt="Holistic Facilities Live" /></a>
 </p>
 
 </div>
@@ -35,7 +38,7 @@ I design and build fast, accessible websites, interactive 3D browser experiences
     <td width="50%" valign="top">
       <a href="https://courseforge-66rl.onrender.com/"><img src="./assets/courseforge-preview.png" alt="CourseForge" width="100%" /></a>
       <h3><a href="https://courseforge-66rl.onrender.com/">CourseForge</a></h3>
-      <p>Agentic AI learning platform that turns YouTube videos and playlists into structured courses with a grounded AI tutor, quizzes, and spaced-repetition revision.</p>
+      <p>AI-powered learning platform that turns YouTube videos and playlists into structured courses with a grounded AI tutor, quizzes, and spaced-repetition revision.</p>
       <ul>
         <li>Transcript ingestion (captions with Whisper fallback), curriculum synthesis, RAG tutor with timestamp citations, SM-2 flashcards</li>
         <li>Switchable LLM backend (Ollama locally or any OpenAI-compatible API), pytest suite, Dockerized and deployed on Render</li>
@@ -90,13 +93,30 @@ I design and build fast, accessible websites, interactive 3D browser experiences
 
 ---
 
-## What I Do
+## What I Build
 
 | | |
 |---|---|
+| **Complete applications** | Product-minded builds from idea to deployment: interface, backend, data, hosting. |
+| **Web apps and software products** | Fast, accessible, secure applications, including interactive 3D experiences (Three.js, React Three Fiber). |
+| **AI-powered applications** | LLM-driven products such as CourseForge: RAG over transcripts, structured generation, switchable local or cloud models. |
+| **Mobile apps** | Native Android apps in Kotlin and Jetpack Compose (ViewModel, StateFlow, Navigation Compose). |
+| **Automation systems** | Python and Playwright pipelines, LLM-assisted workflows, IMAP/SMTP tooling. |
+
+---|---|
 | **Websites that perform** | Fast, accessible, SEO-ready sites with security headers and a clean deployment setup. |
 | **Interactive 3D and motion** | Three.js and React Three Fiber scenes with GSAP animation for products, spaces, and brands. |
 | **Full-stack AI products** | Python/FastAPI and React applications with RAG pipelines, containerized and deployed. |
+
+---
+
+## Mobile Apps
+
+Public Android repositories (Kotlin, Jetpack Compose):
+
+- **[SkillBridge](https://github.com/YashJha22/SkillBridge)**: student career platform (learning, internships, earning). Login-to-home flow and navigation shell built; backend not yet connected.
+- **[Mnemo](https://github.com/YashJha22/Mnemo)**: spaced-repetition flashcard app, in development (ViewModel layer in place; persistence and scheduler still to come).
+- **[FlowLab](https://github.com/YashJha22/FlowLab)**: completed reference app for clean UI / ViewModel / Repository / StateFlow architecture.
 
 ---
 
@@ -109,7 +129,7 @@ End-to-end Python automation I designed and run myself (private tooling, not pub
 - **Email sequencing:** automated multi-step sequences with IMAP reply detection.
 - **Internship scraper:** multi-platform collection feeding a 166-company hiring tracker and a 51-listing Python internship tracker.
 
-**Tools:** Python, Playwright, Groq API, IMAP/SMTP, FastAPI.
+**Tools:** Python, Playwright, Groq API (LLM workflows), IMAP/SMTP, FastAPI.
 
 ---
 
@@ -126,7 +146,7 @@ End-to-end Python automation I designed and run myself (private tooling, not pub
   <img src="https://img.shields.io/badge/FastAPI-0a0908?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Docker-0a0908?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
   <img src="https://img.shields.io/badge/Playwright-0a0908?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Kotlin-practice--level-0a0908?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin (practice-level)" />
+  <img src="https://img.shields.io/badge/Kotlin-0a0908?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
 </p>
 
 ---
