@@ -30,7 +30,7 @@ I design and build fast, accessible websites, interactive 3D browser experiences
         <li>WCAG AAA text contrast (19.3:1), strict CSP headers, unit and Playwright tests</li>
         <li><code>TypeScript</code> <code>Vite</code> <code>Three.js</code> <code>GSAP</code></li>
       </ul>
-      <a href="https://buildora-studio.netlify.app/">Live demo</a> · <a href="https://github.com/YashJha22/buildora">Source</a>
+      <strong>Live website:</strong> <a href="https://buildora-studio.netlify.app/">buildora-studio.netlify.app</a> · <a href="https://github.com/YashJha22/buildora">Source code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://courseforge-66rl.onrender.com/"><img src="./assets/courseforge-preview.png" alt="CourseForge" width="100%" /></a>
@@ -41,7 +41,7 @@ I design and build fast, accessible websites, interactive 3D browser experiences
         <li>Dockerized FastAPI + React app deployed on Render</li>
         <li><code>Python</code> <code>FastAPI</code> <code>SQLAlchemy</code> <code>React</code> <code>Docker</code></li>
       </ul>
-      <a href="https://courseforge-66rl.onrender.com/">Live demo</a> <sub>(free tier, first load may take ~30s)</sub>
+      <strong>Live website:</strong> <a href="https://courseforge-66rl.onrender.com/">courseforge-66rl.onrender.com</a> <sub>(free tier, first load may take ~30s)</sub>
     </td>
   </tr>
   <tr>
@@ -59,7 +59,7 @@ I design and build fast, accessible websites, interactive 3D browser experiences
               <li>Structured data (JSON-LD), sitemap, per-page metadata</li>
               <li><code>React 19</code> <code>TypeScript</code> <code>Tailwind v4</code> <code>Three.js</code></li>
             </ul>
-            <a href="https://anantarth.online">Visit site</a>
+            <strong>Live website:</strong> <a href="https://anantarth.online">anantarth.online</a>
           </td>
         </tr>
       </table>
