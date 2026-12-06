@@ -22,7 +22,7 @@ My core engineering depth is in **Python, Backend Systems, LLM/RAG Pipelines, an
 
 - **Languages:** `Python` · `SQL` · `Java` · `C++`
 - **Backend & Data:** `FastAPI` · `SQLAlchemy 2.0` · `SQLite` · `Pydantic v2` · `REST APIs`
-- **AI & LLM Systems:** `Multi-Stage LLM Pipelines` · `Structured JSON Synthesis` · `RAG with Citations` · `Ollama` · `OpenAI / Groq APIs` · `Whisper` *(building toward tool-calling & agentic workflows)*
+- **AI & LLM Systems:** `Multi-Stage LLM Pipelines` · `Structured JSON Synthesis` · `Retrieval-Augmented Generation (RAG)` · `Speech-to-Text (Whisper)` · `Provider-Agnostic LLM Integration` *(building toward tool-calling & agentic workflows)*
 - **Automation & Infra:** `Playwright` · `BeautifulSoup4` · `IMAP / SMTP` · `APScheduler` · `pytest` · `Docker` · `Render` · `Git`
 
 ---
@@ -39,7 +39,7 @@ My core engineering depth is in **Python, Backend Systems, LLM/RAG Pipelines, an
       <p>Converts raw YouTube videos and multi-hour bootcamps into structured, paced courses with automated study notes, quizzes, SM-2 spaced-repetition flashcards, and a grounded AI tutor.</p>
       <ul>
         <li><strong>Orchestrated LLM Pipeline:</strong> Multi-stage synthesis (metadata → transcripts with Whisper fallback → curriculum → notes → assessments) with JSON repair retries.</li>
-        <li><strong>Backend &amp; Data:</strong> FastAPI + SQLAlchemy 2.0 (<strong>23 relational models</strong> on SQLite), lexical RAG tutor with clickable <code>[MM:SS]</code> citations, switchable Ollama / cloud LLM providers.</li>
+        <li><strong>Backend &amp; Data:</strong> FastAPI + SQLAlchemy 2.0 (<strong>23 relational models</strong> on SQLite), lexical RAG tutor with clickable <code>[MM:SS]</code> citations, and provider-agnostic local/cloud LLM integration.</li>
         <li><strong>Reliability:</strong> <strong>52 pytest tests</strong>, multi-stage Docker build, demo-mode guardrails, and cold-start handling deployed on Render.</li>
       </ul>
       <strong>Live App:</strong> <a href="https://courseforge-66rl.onrender.com/">courseforge-66rl.onrender.com</a> <sub>(free tier, ~30s cold start)</sub>
@@ -56,7 +56,7 @@ Private internal systems engineered and operated end-to-end:
 | System | Engineering Scope | Stack |
 |---|---|---|
 | **B2B Lead Intelligence Pipeline** | Playwright-driven Google Maps extraction & enrichment pipeline exporting 32-column structured Excel datasets (200+ leads across US, UK, and India). | `Python` `Playwright` `Excel/CSV` |
-| **Email Warmup Engine (`warmer.py`)** | Multi-account sender generating threads via Groq LLM with IMAP spam rescue, mark-read automation, and a gradual 5 → 30 emails/day ramp. | `Python` `Groq API` `IMAP/SMTP` |
+| **Email Warmup Engine (`warmer.py`)** | Multi-account sender generating natural email threads via LLM integration with IMAP spam rescue, mark-read automation, and a gradual 5 → 30 emails/day ramp. | `Python` `LLM Integration` `IMAP/SMTP` |
 | **Outreach Sequencer** | Automated multi-step email dispatch and follow-up runner with status tracking. | `Python` `SMTP` |
 | **Internship Discovery Pipeline** | Multi-source collector (GitHub feeds, RemoteOK, Remotive) with SQLite storage, deduplication, rule-based scoring, APScheduler, and Telegram/email alerts. | `Python` `SQLAlchemy` `SQLite` `APScheduler` |
 
