@@ -20,7 +20,7 @@ My core engineering depth is in **Python, Backend Systems, LLM/RAG Pipelines, an
 
 ## Core Engineering Stack (Backend, AI & Automation)
 
-- **Languages:** `Python` · `SQL` · `Java` · `C++`
+- **Languages:** `Python` · `C++` · `SQL` · `Java`
 - **Backend & Data:** `FastAPI` · `SQLAlchemy 2.0` · `SQLite` · `Pydantic v2` · `REST APIs`
 - **AI & LLM Systems:** `Multi-Stage LLM Pipelines` · `Structured JSON Synthesis` · `Retrieval-Augmented Generation (RAG)` · `Speech-to-Text (Whisper)` · `Provider-Agnostic LLM Integration` *(building toward tool-calling & agentic workflows)*
 - **Automation & Infra:** `Playwright` · `BeautifulSoup4` · `IMAP / SMTP` · `APScheduler` · `pytest` · `Docker` · `Render` · `Git`
@@ -62,7 +62,13 @@ Private internal systems engineered and operated end-to-end:
 
 ---
 
-## 03 · Studio & Client Delivery (`Build with Yash`)
+## 03 · Data Structures & Algorithms (C++)
+
+- **[DSA Repository](https://github.com/YashJha22/DSA)** — Pattern-wise Data Structures & Algorithms solutions maintained in **C++** (alongside earlier Java solutions) with automated sync tooling (`sync-dsa.sh`).
+
+---
+
+## 04 · Studio & Client Delivery (`Build with Yash`)
 
 *Delivered end-to-end for clients and product launches (separate from my core Backend/AI interview stack above):*
 
