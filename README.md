@@ -1,153 +1,120 @@
 <div align="center">
 
-<img src="./assets/logo.jpg" alt="Build with Yash logo" width="140" />
+<img src="./assets/logo.jpg" alt="Build with Yash logo" width="128" />
 
 # Yash Jha
-### Full-Stack Software Developer | Application Developer | Agentic AI Engineer
+### Full-Stack Software Developer · Application Developer · Agentic AI Engineer
 **Founder, Build with Yash · India (IST · UTC+5:30)**
 
-I build complete software products — taking an idea from concept to a working, deployed application across web apps, mobile apps, AI-powered platforms, and automation systems.
+I engineer complete software products from architecture to deployment — **AI-powered applications, Python automation pipelines, native Android apps, and interactive web platforms**.
 
 <p>
   <a href="mailto:iyashjha@gmail.com"><img src="https://img.shields.io/badge/Email-iyashjha%40gmail.com-0a0908?style=for-the-badge&logo=gmail&logoColor=dfba73" alt="Email Yash Jha" /></a>
-  <a href="https://buildora-studio.netlify.app/"><img src="https://img.shields.io/badge/Live-Buildora-8f6b24?style=for-the-badge&logoColor=ffffff" alt="Buildora Live" /></a>
-  <a href="https://courseforge-66rl.onrender.com/"><img src="https://img.shields.io/badge/Live-CourseForge-7f1d1d?style=for-the-badge&logoColor=ffffff" alt="CourseForge Live" /></a>
-  <a href="https://anantarth.online"><img src="https://img.shields.io/badge/Live-Anant%20Arth-1c1917?style=for-the-badge&logoColor=dfba73" alt="Anant Arth Live" /></a>
-  <a href="https://holistic-facilities-v5-adik5.vercel.app/"><img src="https://img.shields.io/badge/Live-Holistic%20Facilities-14532d?style=for-the-badge&logoColor=ffffff" alt="Holistic Facilities Live" /></a>
+  <a href="https://courseforge-66rl.onrender.com/"><img src="https://img.shields.io/badge/AI%20Platform-CourseForge-7f1d1d?style=for-the-badge&logo=fastapi&logoColor=ffffff" alt="CourseForge AI Platform" /></a>
+  <a href="https://buildora-studio.netlify.app/"><img src="https://img.shields.io/badge/3D%20Web%20App-Buildora-8f6b24?style=for-the-badge&logo=threedotjs&logoColor=ffffff" alt="Buildora 3D App" /></a>
 </p>
 
 </div>
 
 ---
 
-## Live Production Showcase
+## What I Engineer
+
+| Discipline | Focus & Verified Delivery |
+|---|---|
+| **AI-Powered Software & Pipelines** | Multi-stage LLM orchestration, structured JSON synthesis with repair retries, retrieval-grounded Q&A (`[MM:SS]` citations), and switchable local/cloud models (building toward autonomous tool-using agents). |
+| **Application Development (Mobile & Full-Stack)** | End-to-end product builds combining FastAPI/SQLAlchemy backends, React/TypeScript interfaces, and native Android apps in Kotlin & Jetpack Compose (MVVM, Room, StateFlow). |
+| **Automation & Data Systems** | Production Python tooling using Playwright, Groq LLM workflows, IMAP/SMTP automation, SQLite persistence, deduplication, scoring, and scheduled notifications. |
+| **Interactive 3D & Production Web** | WebGL/Three.js and React Three Fiber experiences engineered with strict CSP headers, automated tests, SEO schemas, and WCAG AAA contrast. |
+
+---
+
+## 01 · Flagship AI Software System
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://buildora-studio.netlify.app/"><img src="./assets/buildora-preview.png" alt="Buildora" width="100%" /></a>
-      <h3><a href="https://buildora-studio.netlify.app/">Buildora</a></h3>
-      <p>Interactive 3D architectural experience. Visitors transition from an orthographic blueprint plan to a light-responsive 3D room with real-time daylight presets.</p>
+    <td width="52%" valign="middle">
+      <a href="https://courseforge-66rl.onrender.com/"><img src="./assets/courseforge-preview.png" alt="CourseForge AI Platform" width="100%" /></a>
+    </td>
+    <td width="48%" valign="top">
+      <h3><a href="https://courseforge-66rl.onrender.com/">CourseForge</a> — Full-Stack AI Learning Platform</h3>
+      <p>Turns raw YouTube videos and multi-hour bootcamps into structured, paced courses with automated study notes, quizzes, SM-2 spaced-repetition flashcards, and a grounded AI tutor.</p>
       <ul>
-        <li>Lighthouse (desktop): 96 Performance, 96 Accessibility, 100 Best Practices, 100 SEO</li>
-        <li>WCAG AAA contrast (19.3:1), strict CSP headers, Node.js unit tests &amp; Playwright mobile checks</li>
-        <li><code>TypeScript</code> <code>Vite 6</code> <code>Three.js</code> <code>GSAP</code></li>
+        <li><strong>AI Pipeline:</strong> Multi-stage LLM synthesis, Whisper caption fallback, structured JSON with repair retry, and lexical RAG tutor with clickable <code>[MM:SS]</code> citations.</li>
+        <li><strong>Backend &amp; Data:</strong> FastAPI + SQLAlchemy 2.0 (23 relational models on SQLite), switchable Ollama / OpenAI-compatible providers, <strong>52 pytest tests</strong>.</li>
+        <li><strong>Deployment:</strong> Multi-stage Docker container with demo-mode guardrails and cold-start wake-up gate on Render.</li>
       </ul>
-      <strong>Live website:</strong> <a href="https://buildora-studio.netlify.app/">buildora-studio.netlify.app</a> · <a href="https://github.com/YashJha22/buildora">Source code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://courseforge-66rl.onrender.com/"><img src="./assets/courseforge-preview.png" alt="CourseForge" width="100%" /></a>
-      <h3><a href="https://courseforge-66rl.onrender.com/">CourseForge</a></h3>
-      <p>Full-stack AI-powered learning platform that converts YouTube videos and playlists into structured courses with a retrieval-grounded tutor, quizzes, and SM-2 flashcards.</p>
-      <ul>
-        <li>Multi-stage LLM pipeline, Whisper transcript fallback, lexical RAG tutor with <code>[MM:SS]</code> citations, SM-2 revision</li>
-        <li>Switchable LLM backend (Ollama locally or OpenAI-compatible APIs), 23 SQLAlchemy models, 52 pytest tests, Dockerized on Render</li>
-        <li><code>Python</code> <code>FastAPI</code> <code>SQLAlchemy</code> <code>React 18</code> <code>Docker</code></li>
-      </ul>
-      <strong>Live website:</strong> <a href="https://courseforge-66rl.onrender.com/">courseforge-66rl.onrender.com</a> <sub>(free tier, first load may take ~30s)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <table>
-        <tr>
-          <td width="50%" valign="middle">
-            <a href="https://anantarth.online"><img src="./assets/anant-arth-preview.png" alt="Anant Arth" width="100%" /></a>
-          </td>
-          <td width="50%" valign="top">
-            <h3><a href="https://anantarth.online">Anant Arth</a></h3>
-            <p>Business operations and consulting website built for executive credibility, organic search visibility, and lead capture.</p>
-            <ul>
-              <li>React 19 + TypeScript + Tailwind v4 frontend with a custom React Three Fiber 3D scene</li>
-              <li>Structured data (<code>ProfessionalService</code>, <code>Person</code>, <code>BreadcrumbList</code> JSON-LD), sitemap, security headers, Web3Forms + <code>mailto:</code> fallback</li>
-              <li><code>React 19</code> <code>TypeScript</code> <code>Tailwind v4</code> <code>React Three Fiber</code></li>
-            </ul>
-            <strong>Live website:</strong> <a href="https://anantarth.online">anantarth.online</a>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <table>
-        <tr>
-          <td width="50%" valign="top">
-            <h3><a href="https://holistic-facilities-v5-adik5.vercel.app/">Holistic Facilities</a></h3>
-            <p>Website for a facility management and manpower services company in Gurgaon &amp; Delhi NCR: services, trust signals, testimonials, and quote/callback enquiry flow.</p>
-            <ul>
-              <li>Animated intro, editorial dark visual system, Lenis smooth scroll</li>
-              <li>Direct quote, callback, WhatsApp, and phone enquiry actions, deployed on Vercel</li>
-              <li><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Lenis</code> <code>Vercel</code></li>
-            </ul>
-            <strong>Live website:</strong> <a href="https://holistic-facilities-v5-adik5.vercel.app/">holistic-facilities-v5-adik5.vercel.app</a>
-          </td>
-          <td width="50%" valign="middle">
-            <a href="https://holistic-facilities-v5-adik5.vercel.app/"><img src="./assets/holistic-facilities-preview.png" alt="Holistic Facilities" width="100%" /></a>
-          </td>
-        </tr>
-      </table>
+      <p><code>Python 3.11</code> <code>FastAPI</code> <code>SQLAlchemy</code> <code>React 18</code> <code>Docker</code></p>
+      <strong>Live App:</strong> <a href="https://courseforge-66rl.onrender.com/">courseforge-66rl.onrender.com</a> <sub>(free tier, ~30s cold start)</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## What I Build
+## 02 · End-to-End Python Automation Systems
 
-| | |
-|---|---|
-| **Complete applications** | End-to-end product engineering from idea to deployment: UI, backend, database, testing, and hosting. |
-| **Web apps & software products** | Fast, accessible, security-hardened applications, including interactive 3D experiences (Three.js, React Three Fiber). |
-| **AI-powered platforms** | Multi-stage LLM pipelines, structured outputs, and retrieval-grounded applications such as CourseForge (building toward autonomous tool-using agents). |
-| **Mobile apps** | Native Android applications in Kotlin and Jetpack Compose (ViewModel, Room, StateFlow, Navigation Compose). |
-| **Automation systems** | Python and Playwright data pipelines, LLM-assisted workflows, and IMAP/SMTP tooling. |
+Private internal systems designed and operated end-to-end (not offered as a lead-gen service — built as production automation engineering):
 
----
-
-## Mobile Apps
-
-Public Android repositories (Kotlin, Jetpack Compose — in development / reference, no published APK releases):
-
-- **[SkillBridge](https://github.com/YashJha22/SkillBridge)**: student career platform (32 Kotlin files, ~3,000 lines). Splash, login, multi-step signup, forgot-password, home dashboard, and Navigation Compose built; backend API not yet connected.
-- **[Mnemo](https://github.com/YashJha22/Mnemo)**: offline-first spaced-repetition flashcard app in development. Compose UI, `DeckViewModel`, and Room database layer (`Deck`, `DeckDao`, `DeckRepository`, `MnemoDatabase`) implemented; scheduler and study flow still to come.
-- **[FlowLab](https://github.com/YashJha22/FlowLab)**: completed reference app demonstrating clean UI / ViewModel / Repository / StateFlow architecture with unit tests.
+| System | Architecture & Verified Implementation | Stack |
+|---|---|---|
+| **B2B Lead Intelligence Scraper** | Playwright-driven Google Maps extraction and enrichment pipeline outputting 32-column structured Excel datasets (200+ leads across US, UK, and India). | `Python` `Playwright` `Excel/CSV` |
+| **Email Warmup Engine (`warmer.py`)** | Multi-account sender generating natural threads via Groq LLM, performing IMAP spam rescue and mark-read cycles on a gradual 5 → 30 emails/day ramp. | `Python` `Groq API` `IMAP/SMTP` |
+| **Automated Outreach Sequencer** | Multi-step email dispatch and follow-up runner with structured status tracking. | `Python` `SMTP` |
+| **Internship Discovery Pipeline** | Multi-source collector (GitHub feeds, RemoteOK, Remotive) with SQLite storage, fingerprinting deduplication, rule-based scoring, APScheduler, and Telegram/email alerts. | `Python` `SQLAlchemy` `SQLite` `APScheduler` |
 
 ---
 
-## Automation Systems
+## 03 · Native Android Applications (Kotlin & Jetpack Compose)
 
-End-to-end Python automation built and operated as internal tooling (private scripts, not public repos):
+Public repositories demonstrating mobile architecture, state management, and local persistence *(active development / architecture reference; no Play Store releases yet)*:
 
-- **B2B lead data scraper:** Playwright-driven Google Maps collection exporting to a 32-column enriched Excel format (200+ leads across the US, UK, and India).
-- **Email warmup system (`warmer.py`):** multi-account sender with Groq-generated content, IMAP-based spam rescue, and a gradual daily ramp (5 → 30 emails/day).
-- **Email sequencing:** automated outreach sequences with follow-ups.
-- **Internship discovery pipeline:** multi-source collector (GitHub feeds, RemoteOK, Remotive) with SQLite storage, rule-based scoring, and Telegram/email notifications.
-
-**Tools:** Python, Playwright, Groq API (LLM workflows), IMAP/SMTP, FastAPI.
+| Application | Engineering Scope | Status | Repository |
+|---|---|---|---|
+| **SkillBridge** | Student career platform (~3,000 lines across 32 Kotlin files): Splash, Login, multi-step Signup, Forgot Password, Home dashboard, and Navigation Compose. | In Development *(UI & nav complete; backend pending)* | [YashJha22/SkillBridge →](https://github.com/YashJha22/SkillBridge) |
+| **Mnemo** | Offline-first spaced-repetition flashcard app built with Compose UI, `DeckViewModel`, and Room persistence (`Deck`, `DeckDao`, `DeckRepository`, `MnemoDatabase`). | In Development *(Room layer complete; scheduler next)* | [YashJha22/Mnemo →](https://github.com/YashJha22/Mnemo) |
+| **FlowLab** | Reference implementation of Unidirectional Data Flow separating Compose UI, ViewModel, Repository, and Kotlin `StateFlow` with unit tests. | Completed Reference | [YashJha22/FlowLab →](https://github.com/YashJha22/FlowLab) |
 
 ---
 
-## Core Stack
+## 04 · Interactive 3D & Production Web Applications
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-0a0908?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-0a0908?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-0a0908?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
-  <img src="https://img.shields.io/badge/Three.js-0a0908?style=flat-square&logo=threedotjs&logoColor=ffffff" alt="Three.js" />
-  <img src="https://img.shields.io/badge/GSAP-0a0908?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-0a0908?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Python-0a0908?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-0a0908?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Docker-0a0908?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/Playwright-0a0908?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Kotlin-0a0908?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
-</p>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://buildora-studio.netlify.app/"><img src="./assets/buildora-preview.png" alt="Buildora 3D App" width="100%" /></a>
+      <h4><a href="https://buildora-studio.netlify.app/">Buildora (3D WebGL)</a></h4>
+      <p>Three.js (r128) architectural engine with volumetric light shaders, GSAP motion, <strong>96</strong> Perf / <strong>100</strong> SEO, 19.3:1 WCAG AAA, Playwright &amp; Node tests.</p>
+      <a href="https://buildora-studio.netlify.app/">Live App</a> · <a href="https://github.com/YashJha22/buildora">Source</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://anantarth.online"><img src="./assets/anant-arth-preview.png" alt="Anant Arth" width="100%" /></a>
+      <h4><a href="https://anantarth.online">Anant Arth</a></h4>
+      <p>React 19 + TypeScript + Tailwind v4 consulting platform with a React Three Fiber 3D scene, JSON-LD SEO, HSTS/CSP headers, and Cloudflare Pages delivery.</p>
+      <a href="https://anantarth.online">Live Site</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://holistic-facilities-v5-adik5.vercel.app/"><img src="./assets/holistic-facilities-preview.png" alt="Holistic Facilities" width="100%" /></a>
+      <h4><a href="https://holistic-facilities-v5-adik5.vercel.app/">Holistic Facilities</a></h4>
+      <p>Dark editorial service platform with animated intro, Lenis smooth scroll, and quote/callback/WhatsApp enquiry flow hosted on Vercel.</p>
+      <a href="https://holistic-facilities-v5-adik5.vercel.app/">Live Site</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Core Engineering Stack
+
+- **AI, Backend & Automation:** `Python 3.11` · `FastAPI` · `SQLAlchemy 2.0` · `SQLite` · `Pydantic` · `LLM Pipelines & RAG` · `Ollama` · `Groq / OpenAI APIs` · `Playwright` · `IMAP/SMTP` · `pytest` · `Docker`
+- **Mobile (Android):** `Kotlin` · `Jetpack Compose` · `Material 3` · `MVVM / ViewModel` · `Room` · `StateFlow` · `Navigation Compose`
+- **Frontend & 3D:** `TypeScript` · `React 18/19` · `Vite 6` · `Three.js` · `React Three Fiber` · `GSAP` · `Tailwind CSS v4`
+- **Cloud & Delivery:** `Render` · `Cloudflare Pages` · `Netlify` · `Vercel` · `GitHub`
 
 ---
 
 <div align="center">
 
-**Have a product or application in mind? [iyashjha@gmail.com](mailto:iyashjha@gmail.com)**
+**Building a software product, AI application, mobile app, or automation system? [iyashjha@gmail.com](mailto:iyashjha@gmail.com)**
 
 </div>
