@@ -22,45 +22,34 @@ My core engineering depth is in **Python, Backend Systems, LLM/RAG Pipelines, an
 
 <table>
   <tr>
-    <td width="22%" valign="top"><strong>Languages</strong></td>
-    <td width="78%">
+    <td width="24%" valign="top"><strong>Languages</strong></td>
+    <td width="76%">
       <img src="https://img.shields.io/badge/Python-0a0908?style=flat-square&logo=python&logoColor=dfba73" alt="Python" />
       <img src="https://img.shields.io/badge/C++-0a0908?style=flat-square&logo=cplusplus&logoColor=dfba73" alt="C++" />
-      <img src="https://img.shields.io/badge/SQL-0a0908?style=flat-square&logo=postgresql&logoColor=dfba73" alt="SQL" />
+      <img src="https://img.shields.io/badge/SQL-0a0908?style=flat-square&logo=sqlite&logoColor=dfba73" alt="SQL" />
       <img src="https://img.shields.io/badge/Java-0a0908?style=flat-square&logo=openjdk&logoColor=dfba73" alt="Java" />
     </td>
   </tr>
   <tr>
-    <td valign="top"><strong>Backend &amp; Data</strong></td>
+    <td valign="top"><strong>Backend &amp; AI</strong></td>
     <td>
       <img src="https://img.shields.io/badge/FastAPI-0a0908?style=flat-square&logo=fastapi&logoColor=dfba73" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/SQLAlchemy_2.0-0a0908?style=flat-square&logo=sqlalchemy&logoColor=dfba73" alt="SQLAlchemy 2.0" />
-      <img src="https://img.shields.io/badge/Pydantic_v2-0a0908?style=flat-square&logo=pydantic&logoColor=dfba73" alt="Pydantic v2" />
-      <img src="https://img.shields.io/badge/SQLite-0a0908?style=flat-square&logo=sqlite&logoColor=dfba73" alt="SQLite" />
-      <img src="https://img.shields.io/badge/REST_APIs-0a0908?style=flat-square&logoColor=dfba73" alt="REST APIs" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>AI &amp; Agentic Systems</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Agentic_Workflows-7f1d1d?style=flat-square&logoColor=ffffff" alt="Agentic Workflows" />
+      <img src="https://img.shields.io/badge/Pydantic-0a0908?style=flat-square&logo=pydantic&logoColor=dfba73" alt="Pydantic" />
+      <img src="https://img.shields.io/badge/SQLAlchemy-0a0908?style=flat-square&logo=sqlalchemy&logoColor=dfba73" alt="SQLAlchemy" />
+      <img src="https://img.shields.io/badge/Agentic_AI-7f1d1d?style=flat-square&logoColor=ffffff" alt="Agentic AI" />
       <img src="https://img.shields.io/badge/MCP-7f1d1d?style=flat-square&logoColor=ffffff" alt="MCP" />
-      <img src="https://img.shields.io/badge/Multi--Stage_LLM_Pipelines-0a0908?style=flat-square&logoColor=dfba73" alt="Multi-Stage LLM Pipelines" />
       <img src="https://img.shields.io/badge/RAG-0a0908?style=flat-square&logoColor=dfba73" alt="RAG" />
-      <img src="https://img.shields.io/badge/Structured_JSON_Synthesis-0a0908?style=flat-square&logoColor=dfba73" alt="Structured JSON Synthesis" />
-      <img src="https://img.shields.io/badge/Whisper_STT-0a0908?style=flat-square&logoColor=dfba73" alt="Whisper" />
     </td>
   </tr>
   <tr>
-    <td valign="top"><strong>Automation &amp; Infra</strong></td>
+    <td valign="top"><strong>Data, Testing &amp; Infra</strong></td>
     <td>
+      <img src="https://img.shields.io/badge/SQLite-0a0908?style=flat-square&logo=sqlite&logoColor=dfba73" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Docker-0a0908?style=flat-square&logo=docker&logoColor=dfba73" alt="Docker" />
       <img src="https://img.shields.io/badge/Playwright-0a0908?style=flat-square&logo=playwright&logoColor=dfba73" alt="Playwright" />
       <img src="https://img.shields.io/badge/pytest-0a0908?style=flat-square&logo=pytest&logoColor=dfba73" alt="pytest" />
-      <img src="https://img.shields.io/badge/Docker-0a0908?style=flat-square&logo=docker&logoColor=dfba73" alt="Docker" />
-      <img src="https://img.shields.io/badge/Render-0a0908?style=flat-square&logo=render&logoColor=dfba73" alt="Render" />
       <img src="https://img.shields.io/badge/Git-0a0908?style=flat-square&logo=git&logoColor=dfba73" alt="Git" />
-      <img src="https://img.shields.io/badge/IMAP_%2F_SMTP-0a0908?style=flat-square&logoColor=dfba73" alt="IMAP / SMTP" />
-      <img src="https://img.shields.io/badge/APScheduler-0a0908?style=flat-square&logoColor=dfba73" alt="APScheduler" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-0a0908?style=flat-square&logo=githubactions&logoColor=dfba73" alt="GitHub Actions" />
     </td>
   </tr>
 </table>
