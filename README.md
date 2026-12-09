@@ -27,7 +27,6 @@ My core engineering depth is in **Python, Backend Systems, LLM/RAG Pipelines, an
       <img src="https://img.shields.io/badge/Python-0a0908?style=flat-square&logo=python&logoColor=dfba73" alt="Python" />
       <img src="https://img.shields.io/badge/C++-0a0908?style=flat-square&logo=cplusplus&logoColor=dfba73" alt="C++" />
       <img src="https://img.shields.io/badge/SQL-0a0908?style=flat-square&logo=sqlite&logoColor=dfba73" alt="SQL" />
-      <img src="https://img.shields.io/badge/Java-0a0908?style=flat-square&logo=openjdk&logoColor=dfba73" alt="Java" />
     </td>
   </tr>
   <tr>
