@@ -18,12 +18,62 @@ My core engineering depth is in **Python, Backend Systems, LLM/RAG Pipelines, an
 
 ---
 
-## Core Engineering Stack (Backend, AI & Automation)
+## Core Engineering Stack
 
-- **Languages:** `Python` · `C++` · `SQL` · `Java`
-- **Backend & Data:** `FastAPI` · `SQLAlchemy 2.0` · `SQLite` · `Pydantic v2` · `REST APIs`
-- **AI & LLM Systems:** `Multi-Stage LLM Pipelines` · `Structured JSON Synthesis` · `Retrieval-Augmented Generation (RAG)` · `Speech-to-Text (Whisper)` · `Provider-Agnostic LLM Integration` *(building toward tool-calling & agentic workflows)*
-- **Automation & Infra:** `Playwright` · `BeautifulSoup4` · `IMAP / SMTP` · `APScheduler` · `pytest` · `Docker` · `Render` · `Git`
+<table>
+  <tr>
+    <td width="22%" valign="top"><strong>Languages</strong></td>
+    <td width="78%">
+      <img src="https://img.shields.io/badge/Python-0a0908?style=flat-square&logo=python&logoColor=dfba73" alt="Python" />
+      <img src="https://img.shields.io/badge/C++-0a0908?style=flat-square&logo=cplusplus&logoColor=dfba73" alt="C++" />
+      <img src="https://img.shields.io/badge/SQL-0a0908?style=flat-square&logo=postgresql&logoColor=dfba73" alt="SQL" />
+      <img src="https://img.shields.io/badge/Java-0a0908?style=flat-square&logo=openjdk&logoColor=dfba73" alt="Java" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Backend &amp; Data</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/FastAPI-0a0908?style=flat-square&logo=fastapi&logoColor=dfba73" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/SQLAlchemy_2.0-0a0908?style=flat-square&logo=sqlalchemy&logoColor=dfba73" alt="SQLAlchemy 2.0" />
+      <img src="https://img.shields.io/badge/Pydantic_v2-0a0908?style=flat-square&logo=pydantic&logoColor=dfba73" alt="Pydantic v2" />
+      <img src="https://img.shields.io/badge/SQLite-0a0908?style=flat-square&logo=sqlite&logoColor=dfba73" alt="SQLite" />
+      <img src="https://img.shields.io/badge/REST_APIs-0a0908?style=flat-square&logoColor=dfba73" alt="REST APIs" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>AI &amp; Agentic Systems</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Agentic_Workflows-7f1d1d?style=flat-square&logoColor=ffffff" alt="Agentic Workflows" />
+      <img src="https://img.shields.io/badge/MCP-7f1d1d?style=flat-square&logoColor=ffffff" alt="MCP" />
+      <img src="https://img.shields.io/badge/Multi--Stage_LLM_Pipelines-0a0908?style=flat-square&logoColor=dfba73" alt="Multi-Stage LLM Pipelines" />
+      <img src="https://img.shields.io/badge/RAG-0a0908?style=flat-square&logoColor=dfba73" alt="RAG" />
+      <img src="https://img.shields.io/badge/Structured_JSON_Synthesis-0a0908?style=flat-square&logoColor=dfba73" alt="Structured JSON Synthesis" />
+      <img src="https://img.shields.io/badge/Whisper_STT-0a0908?style=flat-square&logoColor=dfba73" alt="Whisper" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Automation &amp; Infra</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Playwright-0a0908?style=flat-square&logo=playwright&logoColor=dfba73" alt="Playwright" />
+      <img src="https://img.shields.io/badge/pytest-0a0908?style=flat-square&logo=pytest&logoColor=dfba73" alt="pytest" />
+      <img src="https://img.shields.io/badge/Docker-0a0908?style=flat-square&logo=docker&logoColor=dfba73" alt="Docker" />
+      <img src="https://img.shields.io/badge/Render-0a0908?style=flat-square&logo=render&logoColor=dfba73" alt="Render" />
+      <img src="https://img.shields.io/badge/Git-0a0908?style=flat-square&logo=git&logoColor=dfba73" alt="Git" />
+      <img src="https://img.shields.io/badge/IMAP_%2F_SMTP-0a0908?style=flat-square&logoColor=dfba73" alt="IMAP / SMTP" />
+      <img src="https://img.shields.io/badge/APScheduler-0a0908?style=flat-square&logoColor=dfba73" alt="APScheduler" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Open Source Contributions
+
+| Repository | Contribution | PR |
+|---|---|---|
+| **[repowise-dev/repowise](https://github.com/repowise-dev/repowise)** *(8.5k+ ★)* | Classified Go `//go:build ignore` and blank-import tools files as `tooling` in `code_origin` with full test coverage | [Merged #7178](https://github.com/repowise-dev/repowise/pull/7178) |
+| **[AryamanSi17/synthetic-consumer-research](https://github.com/AryamanSi17/synthetic-consumer-research)** | Implemented standard-library `scored.csv` export handling heterogeneous persona schemas + offline self-tests | [Merged #24](https://github.com/AryamanSi17/synthetic-consumer-research/pull/24) |
+| **[saudademjj/factorio-ai-commander](https://github.com/saudademjj/factorio-ai-commander)** | Added offline `pytest` suites for config precedence, Pydantic validation, BOM fallback, and L0 core utilities | [Merged #6](https://github.com/saudademjj/factorio-ai-commander/pull/6) · [Merged #7](https://github.com/saudademjj/factorio-ai-commander/pull/7) |
 
 ---
 
