@@ -85,6 +85,10 @@ My core engineering depth is in **Python, Backend Systems, LLM/RAG Pipelines, an
   </tr>
 </table>
 
+### [Sift](https://github.com/YashJha22/sift) — LLM Prompt & Compute Waste Optimizer
+Compresses verbose LLM prompts, verifies that schema/format constraints are preserved, and logs estimated monthly spend, energy (Wh), and CO2 savings to SQLite.
+- **Stack:** FastAPI, SQLAlchemy, SQLite, Gemini 2.5 Flash (with deterministic rule-based fallback), `pytest` & `ruff`, Render deployment (`render.yaml`).
+
 ---
 
 ## 02 · End-to-End Python Automation Systems
