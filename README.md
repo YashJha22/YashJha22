@@ -59,6 +59,7 @@ My core engineering depth is in **Python, Backend Systems, LLM/RAG Pipelines, an
 
 | Repository | Contribution | PR |
 |---|---|---|
+| **[kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew)** *(5.4k+ ★)* | Excluded provenance metadata from semantic conflict checks while preserving original session, transcript position, and revision on consolidation reaffirmations | [Merged #55808](https://github.com/kirodotdev/KiroCrew/pull/55808) |
 | **[repowise-dev/repowise](https://github.com/repowise-dev/repowise)** *(8.5k+ ★)* | Classified Go `//go:build ignore` and blank-import tools files as `tooling` in `code_origin` with full test coverage | [Merged #7178](https://github.com/repowise-dev/repowise/pull/7178) |
 | **[AryamanSi17/synthetic-consumer-research](https://github.com/AryamanSi17/synthetic-consumer-research)** | Implemented standard-library `scored.csv` export handling heterogeneous persona schemas + offline self-tests | [Merged #24](https://github.com/AryamanSi17/synthetic-consumer-research/pull/24) |
 | **[saudademjj/factorio-ai-commander](https://github.com/saudademjj/factorio-ai-commander)** | Added offline `pytest` suites for config precedence, Pydantic validation, BOM fallback, and L0 core utilities | [Merged #6](https://github.com/saudademjj/factorio-ai-commander/pull/6) · [Merged #7](https://github.com/saudademjj/factorio-ai-commander/pull/7) |
