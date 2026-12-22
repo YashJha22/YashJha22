@@ -59,8 +59,9 @@ My core engineering depth is in **Python, Backend Systems, LLM/RAG Pipelines, an
 
 | Repository | Contribution | PR |
 |---|---|---|
+| **[secfoo-com/secfoo](https://github.com/secfoo-com/secfoo)** *(1.1k+ ★)* | Fixed `pr-security-review` automation to scan outgoing files on `pre_shell` instead of returning an empty file list | [Merged #404](https://github.com/secfoo-com/secfoo/pull/404) |
 | **[kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew)** *(5.4k+ ★)* | Excluded provenance metadata from semantic conflict checks while preserving original session, transcript position, and revision on consolidation reaffirmations | [Merged #55808](https://github.com/kirodotdev/KiroCrew/pull/55808) |
-| **[repowise-dev/repowise](https://github.com/repowise-dev/repowise)** *(8.5k+ ★)* | Classified Go `//go:build ignore` and blank-import tools files as `tooling` in `code_origin` with full test coverage | [Merged #7178](https://github.com/repowise-dev/repowise/pull/7178) |
+| **[repowise-dev/repowise](https://github.com/repowise-dev/repowise)** *(8.6k+ ★)* | Classified Go `//go:build ignore` and blank-import tools files as `tooling` in `code_origin` with full test coverage | [Merged #7178](https://github.com/repowise-dev/repowise/pull/7178) |
 | **[AryamanSi17/synthetic-consumer-research](https://github.com/AryamanSi17/synthetic-consumer-research)** | Implemented standard-library `scored.csv` export handling heterogeneous persona schemas + offline self-tests | [Merged #24](https://github.com/AryamanSi17/synthetic-consumer-research/pull/24) |
 | **[saudademjj/factorio-ai-commander](https://github.com/saudademjj/factorio-ai-commander)** | Added offline `pytest` suites for config precedence, Pydantic validation, BOM fallback, and L0 core utilities | [Merged #6](https://github.com/saudademjj/factorio-ai-commander/pull/6) · [Merged #7](https://github.com/saudademjj/factorio-ai-commander/pull/7) |
 
@@ -107,7 +108,7 @@ Private internal systems engineered and operated end-to-end:
 
 ## 03 · Data Structures & Algorithms (C++)
 
-- **[DSA Repository](https://github.com/YashJha22/DSA)** — Pattern-wise Data Structures & Algorithms solutions maintained in **C++** (alongside earlier Java solutions) with automated sync tooling (`sync-dsa.sh`).
+- **[DSA Repository](https://github.com/YashJha22/DSA)** — Pattern-wise Data Structures & Algorithms solutions maintained in **C++** with automated sync tooling (`sync-dsa.sh`).
 
 ---
 
@@ -118,13 +119,13 @@ Private internal systems engineered and operated end-to-end:
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://buildora-studio.netlify.app/"><img src="./assets/buildora-preview.png" alt="Buildora" width="100%" /></a>
+      <a href="https://buildora-studio.netlify.app/"><img src="./assets/buildora-preview.jpg" alt="Buildora" width="100%" /></a>
       <h4><a href="https://buildora-studio.netlify.app/">Buildora</a></h4>
       <p>Interactive 3D architectural showcase engineered for high performance (<strong>96</strong> Lighthouse Perf, <strong>100</strong> SEO) and accessibility.</p>
       <a href="https://buildora-studio.netlify.app/">Live Site</a> · <a href="https://github.com/YashJha22/buildora">Repo</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://anantarth.online"><img src="./assets/anant-arth-preview.png" alt="Anant Arth" width="100%" /></a>
+      <a href="https://anantarth.online"><img src="./assets/anant-arth-preview.jpg" alt="Anant Arth" width="100%" /></a>
       <h4><a href="https://anantarth.online">Anant Arth</a></h4>
       <p>Production business operations &amp; consulting website built for executive credibility, structured SEO, and lead capture.</p>
       <a href="https://anantarth.online">Live Site</a>
