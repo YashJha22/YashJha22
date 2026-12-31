@@ -6,7 +6,7 @@
 ### Backend, AI & Forward Deployed Software Engineer (FDE)
 **Founder, Build with Yash · India (IST · UTC+5:30)**
 
-My core engineering depth is in **Python, Backend Systems, LLM/RAG Pipelines, and Automation**. Alongside engineering roles, I run **Build with Yash** to ship live client websites, AI tools, and mobile MVPs end-to-end.
+My core engineering depth is in **Python, Backend Systems, AI Agents, and Workflow Integrations**. Through **Build with Yash**, I partner with teams to diagnose operational bottlenecks and ship custom software, AI agents, and production web apps end-to-end.
 
 <p>
   <a href="mailto:iyashjha@gmail.com"><img src="https://img.shields.io/badge/Email-iyashjha%40gmail.com-0a0908?style=for-the-badge&logo=gmail&logoColor=dfba73" alt="Email Yash Jha" /></a>
