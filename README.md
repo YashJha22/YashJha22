@@ -95,14 +95,14 @@ Compresses verbose LLM prompts, verifies that schema/format constraints are pres
 
 ## 02 · End-to-End Python Automation Systems
 
-Private internal systems engineered and operated end-to-end:
+Production automation systems built and operated to eliminate manual ops, lead sourcing, and outreach bottlenecks:
 
-| System | Engineering Scope | Stack |
+| System | Business Outcome &amp; Scope | Stack |
 |---|---|---|
-| **B2B Lead Intelligence Pipeline** | Playwright-driven Google Maps extraction & enrichment pipeline exporting 32-column structured Excel datasets (200+ leads across US, UK, and India). | `Python` `Playwright` `Excel/CSV` |
-| **Email Warmup Engine (`warmer.py`)** | Multi-account sender generating natural email threads via LLM integration with IMAP spam rescue, mark-read automation, and a gradual 5 → 30 emails/day ramp. | `Python` `LLM Integration` `IMAP/SMTP` |
-| **Outreach Sequencer** | Automated multi-step email dispatch and follow-up runner with status tracking. | `Python` `SMTP` |
-| **Internship Discovery Pipeline** | Multi-source collector (GitHub feeds, RemoteOK, Remotive) with SQLite storage, deduplication, rule-based scoring, APScheduler, and Telegram/email alerts. | `Python` `SQLAlchemy` `SQLite` `APScheduler` |
+| **B2B Lead Intelligence Pipeline** | Automated multi-region lead discovery &amp; enrichment (200+ qualified B2B records across US, UK, and India exported to 32-column structured datasets). | `Python` `Playwright` `Excel/CSV` |
+| **Email Deliverability &amp; Warmup Engine** | Keeps outbound domains out of spam via LLM-generated natural threads, automated IMAP spam rescue, and a 5 → 30/day ramp. | `Python` `LLM Integration` `IMAP/SMTP` |
+| **Automated Outreach Sequencer** | Replaces manual follow-ups with multi-step email dispatch and per-lead status tracking. | `Python` `SMTP` |
+| **Real-Time Opportunity Collector** | Aggregates, deduplicates, and scores feeds (GitHub, RemoteOK, Remotive) with scheduled Telegram/email alerts. | `Python` `SQLAlchemy` `SQLite` `APScheduler` |
 
 ---
 
