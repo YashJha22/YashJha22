@@ -114,7 +114,7 @@ Private internal systems engineered and operated end-to-end:
 
 ## 04 · Studio & Client Delivery (`Build with Yash`)
 
-*Delivered end-to-end for clients and product launches (separate from my core Backend/AI interview stack above):*
+*Delivered end-to-end for clients and product launches:*
 
 <table>
   <tr>
