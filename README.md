@@ -67,8 +67,8 @@ Transforms unstructured natural-language brain dumps into deterministic, conflic
 <table>
   <tr>
     <td width="50%" valign="middle">
-      <a href="https://github.com/YashJha22/sift/releases/download/v1.0-demo/sift-trailer-marvel-90s.mp4"><img src="./assets/sift-trailer-preview.jpg" alt="Watch Sift 90s Launch Trailer" width="100%" /></a>
-      <p align="center"><sub>Click to watch the 90s Launch Trailer (MP4)</sub></p>
+      <a href="https://github.com/YashJha22/sift"><img src="./assets/sift-trailer-preview.gif" alt="Sift 90s Launch Trailer Preview" width="100%" /></a>
+      <p align="center"><sub>Auto-playing trailer preview · <a href="https://github.com/YashJha22/sift/releases/tag/v1.0-demo">Full 90s HD Trailer (with audio)</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/YashJha22/sift">Sift</a> — AI Compute Waste Auditor, AST Repo Scanner &amp; CI Gate</h3>
@@ -80,8 +80,8 @@ Transforms unstructured natural-language brain dumps into deterministic, conflic
       </ul>
       <p>
         <strong>Links:</strong>
-        <a href="https://github.com/YashJha22/sift/releases/download/v1.0-demo/sift-trailer-marvel-90s.mp4">Watch 90s Trailer</a> ·
-        <a href="https://github.com/YashJha22/sift">GitHub Repo</a>
+        <a href="https://github.com/YashJha22/sift">GitHub Repo</a> ·
+        <a href="https://github.com/YashJha22/sift/releases/tag/v1.0-demo">Full 90s Trailer</a>
       </p>
     </td>
   </tr>
