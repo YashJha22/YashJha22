@@ -64,11 +64,28 @@ Transforms unstructured natural-language brain dumps into deterministic, conflic
 - **Persistent Multi-Day Memory:** SQLAlchemy 2.0 persistence (SQLite default, 1-line PostgreSQL switch via `DATABASE_URL`) incorporating prior unfinished tasks and logged distraction triggers.
 - **Testing & Automated Evals:** `pytest` unit/integration suite, automated LLM evaluation benchmark (`evals/eval_scheduler.py`) measuring schema validity, zero-overlap compliance, commitment safety, and p95 latency, plus Docker & Render deployment.
 
-### [Sift](https://github.com/YashJha22/sift) — AI Compute Waste Auditor, AST Repo Scanner & CI Gate
-Identifies redundant prompt tokens, unnecessary GPU energy waste, and over-provisioned frontier model calls inside LLM codebases—shipped as a FastAPI web app, CLI, Python SDK, MCP server, and coding-agent skill.
-- **Prompt Compression & Model Routing:** Counts tokens with `tiktoken` (`cl100k_base`), compresses via Gemini 2.5 Flash (with deterministic offline fallback), runs A/B output parity checks, and quantifies combined compression + model-tier savings.
-- **AST Repo Scanner & CI Gate:** Audits hardcoded prompts across Python (`ast`), JS/TS, and YAML in local or public GitHub repos (with strict `github.com` SSRF guards) and generates `jq`-enforced GitHub Actions token-budget gates.
-- **Security & Observability:** OWASP LLM 2025 hardened endpoints (`x-goog-api-key` header isolation, delimiter sanitization, proxy-aware rate limiting, strict CSP, formula-safe CSV export), SQLite audit log, `ruff`, and `pytest` coverage across API, CLI, MCP, optimizer, and scanner.
+<table>
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="https://github.com/YashJha22/sift/releases/download/v1.0-demo/sift-trailer-marvel-90s.mp4"><img src="./assets/sift-trailer-preview.jpg" alt="Watch Sift 90s Launch Trailer" width="100%" /></a>
+      <p align="center"><sub>Click to watch the 90s Launch Trailer (MP4)</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/YashJha22/sift">Sift</a> — AI Compute Waste Auditor, AST Repo Scanner &amp; CI Gate</h3>
+      <p>Identifies redundant prompt tokens, unnecessary GPU energy waste, and over-provisioned frontier model calls inside LLM codebases—shipped as a FastAPI web app, CLI, Python SDK, MCP server, and coding-agent skill.</p>
+      <ul>
+        <li><strong>Prompt Compression &amp; Model Routing:</strong> Counts tokens with <code>tiktoken</code> (<code>cl100k_base</code>), compresses via Gemini 2.5 Flash (with deterministic offline fallback), runs A/B output parity checks, and quantifies combined compression + model-tier savings.</li>
+        <li><strong>AST Repo Scanner &amp; CI Gate:</strong> Audits hardcoded prompts across Python (<code>ast</code>), JS/TS, and YAML in local or public GitHub repos (with strict <code>github.com</code> SSRF guards) and generates <code>jq</code>-enforced GitHub Actions token-budget gates.</li>
+        <li><strong>Security &amp; Observability:</strong> OWASP LLM 2025 hardened endpoints, SQLite audit log, <code>ruff</code>, and <code>pytest</code> coverage across API, CLI, MCP, optimizer, and scanner.</li>
+      </ul>
+      <p>
+        <strong>Links:</strong>
+        <a href="https://github.com/YashJha22/sift/releases/download/v1.0-demo/sift-trailer-marvel-90s.mp4">Watch 90s Trailer</a> ·
+        <a href="https://github.com/YashJha22/sift">GitHub Repo</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
