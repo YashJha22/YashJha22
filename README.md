@@ -51,7 +51,7 @@ Building guardrailed AI agents, Python/FastAPI backends, and workflow integratio
       </ul>
       <p>
         <strong>Links:</strong>
-        <a href="https://courseforge-66rl.onrender.com/">Live App</a> <sub>(free tier, ~30s cold start)</sub> ·
+        <a href="https://courseforge-66rl.onrender.com/">Live App</a> ·
         <a href="https://github.com/YashJha22/courseforge">GitHub Repo</a>
       </p>
     </td>
@@ -133,8 +133,6 @@ Production Python automation systems built and operated to eliminate manual ops,
 |---|---|---|---|
 | **Hiring & Opportunity Collector** | Aggregates, deduplicates, and scores multi-source feeds (GitHub, RemoteOK, Remotive) with scheduled Telegram/email alerts. | `Python` `SQLAlchemy` `SQLite` `APScheduler` | [Public Repo](https://github.com/YashJha22/hiring-intelligence-automation) |
 | **B2B Lead Intelligence Pipeline** | Automated multi-region lead discovery &amp; enrichment (200+ qualified B2B records across US, UK, and India exported to 32-column structured datasets). | `Python` `Playwright` `Excel/CSV` | *Private · Production* |
-| **Email Deliverability & Warmup Engine** | Keeps outbound domains out of spam via LLM-generated natural threads, automated IMAP spam rescue, and a 5 → 30/day ramp. | `Python` `LLM Integration` `IMAP/SMTP` | *Private · Production* |
-| **Automated Outreach Sequencer** | Replaces manual follow-ups with multi-step email dispatch and per-lead status tracking. | `Python` `SMTP` | *Private · Production* |
 
 ---
 
@@ -158,7 +156,6 @@ Production Python automation systems built and operated to eliminate manual ops,
     <td width="24%" valign="top"><strong>Languages</strong></td>
     <td width="76%">
       <img src="https://img.shields.io/badge/Python-0a0908?style=flat-square&logo=python&logoColor=dfba73" alt="Python" />
-      <img src="https://img.shields.io/badge/TypeScript-0a0908?style=flat-square&logo=typescript&logoColor=dfba73" alt="TypeScript" />
       <img src="https://img.shields.io/badge/SQL-0a0908?style=flat-square" alt="SQL" />
       <img src="https://img.shields.io/badge/C++-0a0908?style=flat-square&logo=cplusplus&logoColor=dfba73" alt="C++" />
     </td>
